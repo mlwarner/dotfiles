@@ -43,6 +43,7 @@ STOW_PACKAGES=(
     "ghostty"
     "git"
     "neovim"
+    "rex"
     "tmux"
     "vscode"
 )
